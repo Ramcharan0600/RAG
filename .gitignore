@@ -1,0 +1,36 @@
+# Virtual environments
+langchain_env/
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+
+# Streamlit / local runtime
+.streamlit/
+
+# Generated app data
+data/tmp/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# RAG generated data
+data/tmp/
+data/vector_stores/
+
+# Local backup
+requirements.txt.old
